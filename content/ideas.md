@@ -15,13 +15,13 @@ Every reel must be an AI reel (tools, prompts, AI hacks). No office-humour-only 
 
 ## Next up
 - [x] AI: "Explain this error to me" prompt for developers (paste error, get cause + fix + prevention) (2026-11-29)
-- [ ] AI: Turn meeting notes into action items with owners + deadlines (prompt + result)
-- [ ] AI: 3 prompts to prepare for any job interview (company research, mock questions, STAR answers)
-- [ ] AI: Reply to an angry client politely (before vs after, dramatic)
-- [ ] AI: Make AI give shorter answers ("in 3 bullets, under 50 words")
-- [ ] AI: Plan a week of healthy Indian meals on a budget with one prompt
-- [ ] AI: Excel formula help, describe what you want and get the formula
-- [ ] AI: Salary negotiation email prompt (polite, confident)
+- [x] AI: Turn meeting notes into action items with owners + deadlines (prompt + result) (2026-11-30)
+- [x] AI: 3 prompts to prepare for any job interview (company research, mock questions, STAR answers) (2026-12-01)
+- [x] AI: Reply to an angry client politely (before vs after, dramatic) (2026-12-02)
+- [x] AI: Make AI give shorter answers ("in 3 bullets, under 50 words") (2026-12-03)
+- [x] AI: Plan a week of healthy Indian meals on a budget with one prompt (2026-12-04)
+- [x] AI: Excel formula help, describe what you want and get the formula (2026-12-05)
+- [x] AI: Salary negotiation email prompt (polite, confident) (2026-12-06)
 - [ ] AI: "Act as my critic", ask AI to find flaws in your plan
 - [ ] AI: Learn any skill in 30 days, AI makes the roadmap
 - [ ] AI: Summarise a long article or PDF into 5 bullet points

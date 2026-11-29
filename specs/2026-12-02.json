@@ -1,0 +1,48 @@
+{
+ "tag": "AI HACK #7",
+ "music": "dramatic",
+ "caption": "Angry client email at 10 PM? 😤 Don't reply in anger. Let AI make it calm and professional.\n\nTag a colleague who needs this 👇\n\n#clientmanagement #emailtips #worksmart #aitips #chatgpt #corporatelife #communication #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Angry client?",
+    "Don't reply",
+    "like this"
+   ],
+   "accent": 2,
+   "sub": "(before vs after)",
+   "dur": 3
+  },
+  {
+   "type": "text",
+   "title": "BEFORE",
+   "text": "\"That's not our fault. Read the contract.\"",
+   "color": "red",
+   "size": 110,
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Rewrite my reply to this client to be calm, polite and solution-focused. Acknowledge their concern and give a clear next step: [paste your reply].",
+   "dur": 6
+  },
+  {
+   "type": "result",
+   "title": "AFTER:",
+   "text": "Hi Mr. Mehta, I understand the delay is frustrating. Let me check the details today and share an update by 5 PM tomorrow.",
+   "footer": "Client calm. Job safe.",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for your next tough email",
+   "pill": "Tag a colleague",
+   "pill_sub": "who needs this",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

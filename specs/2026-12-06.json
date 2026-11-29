@@ -1,0 +1,41 @@
+{
+ "tag": "PROMPT #8",
+ "music": "chill",
+ "caption": "Scared to ask for a raise? 💼 This AI prompt writes a polite, confident salary email for you.\n\nComment \"PROMPT\" and I'll send more career prompts 📩\n\n#salarynegotiation #appraisal #careertips #aiprompts #chatgpt #corporatelife #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Appraisal coming?",
+    "Ask for more",
+    "with this prompt"
+   ],
+   "accent": 2,
+   "sub": "(polite + confident)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Write a polite, confident email to my manager asking for a salary revision. My role: [role]. My wins this year: [3 achievements]. Keep it under 150 words.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Hi Sameer, this year I led the client migration and cut report time by half. I'd love to discuss a revision that reflects this. Can we talk this week?",
+   "footer": "Clear, kind, confident.",
+   "tip": "Tip: lead with results, not needs",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "before your appraisal",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more career prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

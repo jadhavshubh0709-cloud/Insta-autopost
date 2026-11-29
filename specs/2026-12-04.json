@@ -1,0 +1,41 @@
+{
+ "tag": "PROMPT #7",
+ "music": "chill",
+ "caption": "\"What should I cook this week?\" 🍛 Let AI plan your healthy Indian meals on a budget in one prompt.\n\nComment \"PROMPT\" and I'll share more home prompts 📩\n\n#mealplanning #indianfood #healthyeating #aiprompts #chatgpt #budgetliving #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "\"What to cook",
+    "today?\"",
+    "Ask AI once a week"
+   ],
+   "accent": 2,
+   "sub": "(healthy + budget)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Plan 7 days of simple, healthy Indian meals for [number] people on a tight budget. We are [veg/non-veg]. Use common ingredients and give one grocery list for the week.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Mon: poha, dal rice, roti sabzi\nTue: upma, rajma rice, khichdi\n+ one grocery list for the week",
+   "footer": "No more daily confusion.",
+   "tip": "Tip: add foods your family dislikes",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for Sunday planning",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more home prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

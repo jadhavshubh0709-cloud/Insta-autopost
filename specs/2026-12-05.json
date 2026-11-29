@@ -1,0 +1,41 @@
+{
+ "tag": "AI HACK #9",
+ "music": "upbeat",
+ "caption": "Can't remember Excel formulas? 📊 Just describe what you want and let AI write it.\n\nComment \"PROMPT\" for more Excel hacks 📩\n\n#excel #exceltips #officehacks #aitips #chatgpt #productivity #spreadsheets #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Hate Excel",
+    "formulas?",
+    "Just describe it"
+   ],
+   "accent": 2,
+   "sub": "(AI writes the formula)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Write an Excel formula. Column A has names, column B has sales. I want the total sales for [name]. Explain the formula in one line.",
+   "dur": 6
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "=SUMIF(A:A, \"Anita\", B:B)\nAdds column B only where column A says Anita.",
+   "footer": "Done in 10 seconds.",
+   "tip": "Tip: tell AI which columns hold what",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for your next report",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more Excel hacks",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

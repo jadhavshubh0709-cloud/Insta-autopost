@@ -1,0 +1,51 @@
+{
+ "tag": "AI HACK #6",
+ "music": "upbeat",
+ "caption": "Interview this week? 🎯 Use these 3 AI prompts to prepare like a pro.\n\nWhich one will you try first? Comment 1, 2 or 3 👇\n\n#interviewtips #jobsearch #careertips #aiprompts #chatgpt #freshers #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Interview tomorrow?",
+    "Use these",
+    "3 AI prompts"
+   ],
+   "accent": 2,
+   "sub": "(save before you forget)",
+   "dur": 3
+  },
+  {
+   "type": "item",
+   "num": 1,
+   "title": "Know the company",
+   "text": "\"Summarise what [company] does and its recent news.\"",
+   "tag": "sound informed",
+   "dur": 3.5
+  },
+  {
+   "type": "item",
+   "num": 2,
+   "title": "Mock interview",
+   "text": "\"Ask me 10 questions for a [role] interview, one by one.\"",
+   "tag": "practice anytime",
+   "dur": 3.5
+  },
+  {
+   "type": "item",
+   "num": 3,
+   "title": "STAR answers",
+   "text": "\"Turn this experience into a STAR answer: [story].\"",
+   "tag": "clear and confident",
+   "dur": 3.5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for your next interview",
+   "pill": "Comment 1, 2 or 3",
+   "pill_sub": "which one will you try?",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

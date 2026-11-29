@@ -1,0 +1,41 @@
+{
+ "tag": "AI HACK #8",
+ "music": "funky",
+ "caption": "Asked AI a simple question and got an essay? 😂 Add this one line to every prompt.\n\nComment \"PROMPT\" for more tricks like this 📩\n\n#aihacks #chatgpt #aiprompts #productivity #aitips #techtips #worksmart #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Asked AI 1 thing?",
+    "Got a",
+    "10 page essay?"
+   ],
+   "accent": 2,
+   "sub": "(add this one line)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Add this line",
+   "text": "Answer in 3 bullet points, under 50 words. No intro, no summary.",
+   "dur": 5
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "- Restart the router\n- Forget and rejoin the WiFi\n- Update the laptop drivers",
+   "footer": "Straight to the point.",
+   "tip": "Tip: say who it is for, like \"for a beginner\"",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "and stop scrolling essays",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more tricks",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

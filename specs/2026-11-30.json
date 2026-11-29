@@ -1,0 +1,41 @@
+{
+ "tag": "PROMPT #6",
+ "music": "chill",
+ "caption": "Long meeting, zero clarity? 😵 Paste your notes into AI with this prompt and get clear action items with owners and deadlines.\n\nComment \"PROMPT\" and I'll send more work prompts 📩\n\n#meetings #productivity #aiprompts #chatgpt #worksmart #officelife #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "1 hour meeting.",
+    "Nobody knows",
+    "who does what?"
+   ],
+   "accent": 2,
+   "sub": "(fix it in 10 seconds)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Here are my meeting notes: [paste notes]. Turn them into a table of action items with 3 columns: task, owner, deadline. If an owner or deadline is missing, mark it as TBD.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "1. Send revised quote - Priya - Tue\n2. Fix login bug - Rahul - Thu\n3. Book client demo - TBD - Fri",
+   "footer": "Share it in the team chat.",
+   "tip": "Tip: paste it right after the call",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for your next meeting",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more work prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}
