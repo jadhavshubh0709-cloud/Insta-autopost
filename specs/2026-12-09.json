@@ -1,0 +1,49 @@
+{
+ "tag": "AI HACK #11",
+ "music": "upbeat",
+ "caption": "No time to read that 40-page PDF? 📄 Get the 5 points that matter in seconds.\n\nComment \"PROMPT\" and I'll send the summary prompt 📩\n\n#aitools #aihacks #productivity #chatgpt #studytips #worksmarter #timesaver #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "40-page PDF?",
+    "Read it in",
+    "30 seconds"
+   ],
+   "accent": 2,
+   "sub": "(with one prompt)",
+   "dur": 3
+  },
+  {
+   "type": "item",
+   "num": 1,
+   "title": "Upload the file",
+   "text": "Or paste the article text into the AI chat.",
+   "tag": "step one",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Then ask this",
+   "text": "Summarise this in 5 bullet points for a busy reader. Add 1 line on what I should do next. Keep each point under 15 words.",
+   "dur": 6
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "- Sales grew in the south region\n- Costs rose due to logistics\n- New app launch in Q1\n- Hiring freeze till March\nNext: review your team budget",
+   "footer": "Done before your chai.",
+   "tip": "Tip: always check key numbers",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for your next long report",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more AI prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

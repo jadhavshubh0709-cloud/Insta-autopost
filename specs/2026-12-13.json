@@ -1,0 +1,55 @@
+{
+ "tag": "AI HACK #12",
+ "music": "dramatic",
+ "caption": "Same AI, very different answers 🤯 The secret is in your prompt.\n\nComment 1 if you use short prompts, 2 if you use detailed ones 👇\n\n#aiprompts #chatgpt #aihacks #prompting #productivity #aitips #worksmarter #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Same AI.",
+    "Better prompt.",
+    "Better answer."
+   ],
+   "accent": 1,
+   "sub": "(see the difference)",
+   "dur": 3
+  },
+  {
+   "type": "text",
+   "title": "BEFORE",
+   "text": "\"Write a leave email\"",
+   "color": "red",
+   "size": 110,
+   "dur": 2.5
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Dear Sir, I want leave. Please approve. Thanks.",
+   "footer": "Vague in, vague out.",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "AFTER",
+   "text": "Write a polite leave email to my manager for [dates] for my cousin's wedding. Mention my tasks are handed over to [name]. Keep it under 80 words.",
+   "dur": 6
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Hi Neha, I'd like leave from 18 to 20 Dec for my cousin's wedding. Arjun will cover my tasks. Please let me know if that works.",
+   "footer": "Details in, quality out.",
+   "dur": 4.5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "and write better prompts",
+   "pill": "Comment 1 or 2",
+   "pill_sub": "short or detailed?",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

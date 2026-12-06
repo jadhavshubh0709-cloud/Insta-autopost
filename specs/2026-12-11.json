@@ -1,0 +1,41 @@
+{
+ "tag": "PROMPT #11",
+ "music": "chill",
+ "caption": "Running a small business and stuck on captions? 🛍️ One prompt gives you 10 ideas.\n\nComment \"PROMPT\" and I'll send it to you 📩\n\n#smallbusiness #instagramtips #aiprompts #chatgpt #contentcreation #marketingtips #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "10 Instagram",
+    "captions",
+    "in 10 seconds"
+   ],
+   "accent": 0,
+   "sub": "(for any small business)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "I run a [business type] in [city]. Write 10 short Instagram captions for [product or offer]. Mix fun, festive and helpful tones. Add a call to action in each.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "1. Diwali ready? Our kaju katli boxes are here. DM to order!\n2. Sweet tooth calling? Fresh batch out at 5 PM.\n3. Gift sweets, not stress. Order today.",
+   "footer": "A week of posts, done.",
+   "tip": "Tip: share it with a shop owner",
+   "dur": 5.5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for your next post",
+   "pill": "Tag a business owner",
+   "pill_sub": "who needs this",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tag": "PROMPT #10",
+ "music": "funky",
+ "caption": "Sent an email 3 days ago... still no reply? 👀 Let AI write a follow-up that's polite, not desperate.\n\nComment \"PROMPT\" for more email prompts 📩\n\n#emailtips #aiprompts #chatgpt #corporatelife #worklife #officelife #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "No reply",
+    "for 3 days?",
+    "Try this"
+   ],
+   "accent": 2,
+   "sub": "(polite, not desperate)",
+   "dur": 3
+  },
+  {
+   "type": "text",
+   "title": "Not this:",
+   "text": "\"Hello?? Any update???\"",
+   "color": "red",
+   "size": 100,
+   "dur": 2.5
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Write a short, polite follow-up email. I sent [topic] on [day] and got no reply. Keep it friendly, under 60 words, with one clear question.",
+   "dur": 6
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Hi Priya, just bringing this to the top of your inbox. Could you share your feedback on the proposal by Friday? Happy to help if anything is unclear.",
+   "footer": "Polite. Clear. Gets replies.",
+   "dur": 4.5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "for the next ghosted email",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more AI prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

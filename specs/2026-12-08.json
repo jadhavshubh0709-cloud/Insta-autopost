@@ -1,0 +1,41 @@
+{
+ "tag": "AI HACK #10",
+ "music": "upbeat",
+ "caption": "Want to learn a new skill but don't know where to start? 🚀 Let AI build your 30-day roadmap.\n\nComment \"PROMPT\" and I'll send the full roadmap prompt 📩\n\n#learnwithai #aitools #upskilling #chatgpt #careergrowth #aihacks #selfimprovement #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Learn any skill",
+    "in 30 days",
+    "with AI"
+   ],
+   "accent": 1,
+   "sub": "(it makes the plan)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Make a 30-day learning roadmap for [skill]. I have [1 hour] a day and I am a beginner. Split it into 4 weeks with daily tasks and one mini project each week.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Week 1: Basics + 1 small exercise daily\nWeek 2: Core tools + mini project\nWeek 3: Real examples + practice\nWeek 4: Final project + revision",
+   "footer": "A plan you can actually follow.",
+   "tip": "Tip: tick off one day at a time",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "and start tomorrow",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more AI prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

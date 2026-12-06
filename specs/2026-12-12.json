@@ -1,0 +1,41 @@
+{
+ "tag": "PROMPT #12",
+ "music": "chill",
+ "caption": "\"Tell me about yourself\" freezes everyone 😅 Let AI prepare a 2-minute intro that sounds like you.\n\nComment \"PROMPT\" for more interview prompts 📩\n\n#interviewtips #jobsearch #careertips #aiprompts #chatgpt #freshers #aitips #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "\"Tell me about",
+    "yourself\"",
+    "sorted with AI"
+   ],
+   "accent": 2,
+   "sub": "(2-minute intro)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Write a 2-minute interview self-introduction for a [role] role. My background: [education], [experience], [2 key wins]. Make it natural, confident and easy to speak aloud.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Hi, I'm Rohan. I studied commerce in Pune and spent 2 years in operations, where I cut invoice delays by 30%. Now I want to bring that to your team.",
+   "footer": "Practise it 3 times aloud.",
+   "tip": "Tip: end with why this role",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "before your interview",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more AI prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "tag": "PROMPT #9",
+ "music": "chill",
+ "caption": "Your plan looks perfect... to you 🤔 Ask AI to be your toughest critic before your boss is.\n\nComment \"PROMPT\" and I'll send more thinking prompts 📩\n\n#aiprompts #chatgpt #productivity #worksmarter #careertips #aitips #corporatelife #smartwork",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Make AI",
+    "your toughest",
+    "critic"
+   ],
+   "accent": 2,
+   "sub": "(before your boss is)",
+   "dur": 3
+  },
+  {
+   "type": "chat",
+   "title": "Copy this prompt",
+   "text": "Act as a strict critic. Here is my plan: [your plan]. List the 5 biggest flaws, risks or gaps, and suggest one fix for each. Be honest, not polite.",
+   "dur": 7
+  },
+  {
+   "type": "result",
+   "title": "AI's version:",
+   "text": "Flaw 1: No deadline for phase 2.\nFix: add a date and an owner.\nFlaw 2: Budget ignores Diwali leave.\nFix: plan for a 1-week slowdown.",
+   "footer": "Fix it before the meeting.",
+   "tip": "Tip: ask for 5 flaws, not feedback",
+   "dur": 5
+  },
+  {
+   "type": "cta",
+   "big": "SAVE this",
+   "sub": "before your next big plan",
+   "pill": "Comment PROMPT",
+   "pill_sub": "for more AI prompts",
+   "follow": "Follow for daily AI hacks",
+   "dur": 4
+  }
+ ]
+}
